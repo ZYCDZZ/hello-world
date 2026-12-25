@@ -1,2 +1,6 @@
 # hello-world
-hello
+
+hello Github！
+
+I am a student hpu.
+
